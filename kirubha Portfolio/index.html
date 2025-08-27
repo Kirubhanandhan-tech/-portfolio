@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kirubhanandhan | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">KS</div>
+    <div class="hamburger" id="hamburger">☰</div>
+    <nav id="nav-menu">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button id="theme-toggle">🌙</button>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <img src="image/my img.jpg" alt="Profile Photo">
+    <h1>Hi, I'm <span>Kirubhanandhan</span></h1>
+    <p><span id="typed-text"></span><span class="cursor">|</span></p>
+    <a href="#contact" class="btn">Hire Me</a>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="fade-in">
+    <h2>About Me</h2>
+    <p>
+      I am a passionate .NET Developer eager to create robust and scalable web applications.
+      Skilled in C#, ASP.NET, SQL Server, and front-end technologies. Always learning and adapting to
+      new challenges.
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="fade-in">
+    <h2>Skills</h2>
+    <div class="skills-container">
+      <div class="skill-card"><i class="fab fa-html5"></i><p>HTML</p></div>
+      <div class="skill-card"><i class="fab fa-css3-alt"></i><p>CSS</p></div>
+      <div class="skill-card"><i class="fab fa-js-square"></i><p>JavaScript</p></div>
+      <div class="skill-card"><i class="fas fa-code"></i><p>C#</p></div>
+      <div class="skill-card"><i class="fas fa-globe"></i><p>ASP.NET</p></div>
+      <div class="skill-card"><i class="fas fa-database"></i><p>SQL Server</p></div>
+      <div class="skill-card"><i class="fas fa-database"></i><p>MySQL</p></div>
+      <!-- <div class="skill-card"><i class="fab fa-react"></i><p>React</p></div> -->
+      <div class="skill-card"><i class="fas fa-laptop-code"></i><p>ADO.NET</p></div>
+      <div class="skill-card"><i class="fab fa-github"></i><p>GitHub</p></div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="fade-in">
+    <h2>Projects</h2>
+    <div class="project-gallery">
+      <div class="project-card">
+        <img src="image/doner.jpg" alt="Donor Registration">
+        <h3>Donor Registration System</h3>
+        <p>ASP.NET MVC app for donor registration & payments with SQL Server backend.</p>
+      </div>
+      <div class="project-card">
+        <img src="image/movie-ticket-booking.png" alt="Movie Booking">
+        <h3>Movie Ticket Booking App</h3>
+        <p>Online platform for booking movie tickets with schedules & pricing.</p>
+      </div>
+      <div class="project-card">
+        <img src="image/bus.jpg" alt="Bus Booking">
+        <h3>Online Bus Booking System</h3>
+        <p>ASP.NET MVC project for searching, booking & managing bus tickets.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resume -->
+  <section id="resume" class="fade-in">
+    <h2>Resume</h2>
+    <a href="Resume/kirubhanandhan_BE-cse_8.0_dotnet developer.pdf" download class="btn">Download Resume</a>
+  </section>
+
+  <!-- Contact -->
+  <!-- Contact Section -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <h2 class="section-title">Contact Me</h2>
+      <p class="section-subtitle">I’d love to hear from you 🚀</p>
+
+      <!-- Contact Info -->
+      <div class="contact-info">
+        <p><i class="fas fa-envelope"></i> kirubhanandhan07@gmail.com</p>
+        <p><i class="fas fa-phone"></i> ‪+91 6374580796‬</p>
+        <p><i class="fas fa-map-marker-alt"></i> Chennai, India</p>
+      </div>
+
+      <!-- Contact Form -->
+      <form class="contact-form">
+        <div class="form-group">
+          <i class="fas fa-user"></i>
+          <input type="text" placeholder="Your Name" required>
+        </div>
+        <div class="form-group">
+          <i class="fas fa-envelope"></i>
+          <input type="email" placeholder="Your Email" required>
+        </div>
+        <div class="form-group">
+          <i class="fas fa-comment-dots"></i>
+          <textarea placeholder="Your Message" required></textarea>
+        </div>
+        <button type="submit" class="contact-btn">
+          <i class="fas fa-paper-plane"></i> Send Message
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+
+
+  <footer>
+    <p>© 2025 Kirubhanandhan | All Rights Reserved</p>
+  </footer>
+
+  <!-- Floating Social Bar -->
+  <div class="social-bar">
+    <a href="https://www.linkedin.com/in/kirubhanandhan-s" target="_blank"><i class="fab fa-linkedin"></i></a>
+    <a href="https://github.com/" target="_blank"><i class="fab fa-github"></i></a>
+    <a href="mailto:kirubhanandhan07@gmail.com"><i class="fas fa-envelope"></i></a>
+    <a href="tel:6374580796"><i class="fas fa-phone"></i></a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
